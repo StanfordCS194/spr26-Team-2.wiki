@@ -9,7 +9,7 @@ We are aiming to build an AR platform that recreates dorm spaces and allows user
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses | Email (@stanford.edu) |
 |--------|--------|----------------|----------------|------------|------------------------|
-| Joey Tenesaca | Data Processing, C#, Circuits | FL Studio | 3D Spaces | FL Studio | joeytene |
+| Joey Tenesaca | Data Processing, C#, Circuits | Ableton | 3D Spaces | FL Studio | joeytene |
 | Member 2 | TBD | TBD | TBD | TBD | TBD |
 | Member 3 | TBD | TBD | TBD | TBD | TBD |
 | Member 4 | TBD | TBD | TBD | TBD | TBD |
