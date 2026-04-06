@@ -14,7 +14,7 @@ We are aiming to build an AR platform that recreates real dorm spaces, starting 
 
 | Member | Photo | Skills / Expertise | Personal Traits | Desired Growth | Gaps / Weaknesses | Email (@stanford.edu) |
 |--------|-------|--------------------|-----------------|----------------|-------------------|------------------------|
-| Member 1 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
+| John Salvi | ![John Salvi Photo](https://drive.google.com/file/d/1EHPTxyICVz3y77RWS8dQp9fjf6V5lLdj/view?usp=sharing) | Blender, Capture, SDK integration | Hardworking, Flexible | Simulation | Computer Architecture | jsalvi05@stanford.edu |
 | Member 2 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
 | Member 3 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
 | Member 4 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
