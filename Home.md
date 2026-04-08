@@ -1,8 +1,8 @@
-# Welcome to X Wiki!
+# Welcome to Discover Wiki!
 
-![Team Logo](INSERT_LOGO_IMAGE_URL_HERE)
+![Team Logo](https://img.freepik.com/free-vector/isolated-tree-house_1308-26299.jpg?semt=ais_hybrid&w=740&q=80)
 
-**Team Name:** X  
+**Team Name:** Discover  
 **Theme Music:** [Insert song title here](INSERT_LINK_HERE)
 
 X aims to transform the housing experience by making it more personal, interactive, and immersive. We are building an AR platform and recreation of dorms—starting with freshman dorms at Stanford for our initial MVP—that allows users to explore rooms interactively and decorate them. We are a team of coders working to make housing easier to imagine, customize, and experience.
@@ -14,8 +14,8 @@ We are aiming to build an AR platform that recreates real dorm spaces, starting 
 
 | Member | Photo | Skills / Expertise | Personal Traits | Desired Growth | Gaps / Weaknesses | Email (@stanford.edu) |
 |--------|-------|--------------------|-----------------|----------------|-------------------|------------------------|
-| John Salvi | ![John Salvi Photo](https://drive.google.com/file/d/1EHPTxyICVz3y77RWS8dQp9fjf6V5lLdj/view?usp=sharing) | Blender, Capture, SDK integration | Hardworking, Flexible | Simulation | Computer Architecture | jsalvi05@stanford.edu |
-| Member 2 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
+| John Salvi | ![John Salvi Photo](https://drive.google.com/file/d/1EHPTxyICVz3y77RWS8dQp9fjf6V5lLdj/view?usp=sharing) | Blender, Capture, SDK integration | Hardworking, Flexible | Simulation | Computer Architecture | jsalvi05 |
+| Joey Tenesaca | ![Joey Tenesaca Photo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqLJx80eb-kajlMbVi2lhkxNDputaAdtRpBg&s) | Data Analytics, ML, Systems | Flexible | 3D Interactive Spaces | Art / Visuals | joeytene |
 | Member 3 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
 | Member 4 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
 | Member 5 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
@@ -33,10 +33,5 @@ We are aiming to build an AR platform that recreates real dorm spaces, starting 
 - More user testing and validation
 - Stronger integration between interactive design and engineering
 
-## TEAM COMMUNICATION
-- **Slack:** [Insert Slack link here](INSERT_LINK_HERE)
-- **Email group:** [Insert team email or contact method here](mailto:INSERT_EMAIL_HERE)
-- **Repository:** [Insert repo link here](INSERT_LINK_HERE)
-
 ## THEME
-TBD
+AR
