@@ -17,7 +17,7 @@ We are aiming to build an AR platform that recreates real dorm spaces, starting 
 | John Salvi | ![John Salvi Photo](https://drive.google.com/file/d/1EHPTxyICVz3y77RWS8dQp9fjf6V5lLdj/view?usp=sharing) | Blender, Capture, SDK integration | Hardworking, Flexible | Simulation | Computer Architecture | jsalvi05 |
 | Joey Tenesaca | ![Joey Tenesaca Photo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqLJx80eb-kajlMbVi2lhkxNDputaAdtRpBg&s) | Data Analytics, ML, Systems | Flexible | 3D Interactive Spaces | Art / Visuals | joeytene |
 | Member 3 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
-| Member 4 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
+| Member 4 | ![](https://gostanford.com/imgproxy/wTyLLqqTzblcYhrMssEiieJXyBqZl18KlM3kXQt0jm0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3N0YW5mb3JkLXByb2QvMjAyNS8xMi8wMy9nem9BUFNqbjM5eThabjZ5Rll6MER1NzhnUUdzNU95dEd3V3VvcGNkLnBuZw.png) | Computer Science | Tall, Hard-working | Community based building | iOS Dev | laoluog |
 | Member 5 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
 
 ## AREAS OF EXPERTISE
