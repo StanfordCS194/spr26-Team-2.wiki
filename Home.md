@@ -1,37 +1,48 @@
-# Welcome to Discover Wiki!
+# TreeView Wiki
 
-![Team Logo](https://img.freepik.com/free-vector/isolated-tree-house_1308-26299.jpg?semt=ais_hybrid&w=740&q=80)
+![TreeView Logo](https://img.freepik.com/free-vector/isolated-tree-house_1308-26299.jpg?semt=ais_hybrid&w=740&q=80)
 
-**Team Name:** Discover  
-**Theme Music:** [Insert song title here](INSERT_LINK_HERE)
+## Overview
+TreeView is a web app designed to help Stanford frosh preview and plan their dorm room before move-in. Users can explore modeled freshman dorm spaces, view layouts on their phone, and customize the room with furniture and design choices to better understand how they want to live in the space.
 
-X aims to transform the housing experience by making it more personal, interactive, and immersive. We are building an AR platform and recreation of dorms—starting with freshman dorms at Stanford for our initial MVP—that allows users to explore rooms interactively and decorate them. We are a team of coders working to make housing easier to imagine, customize, and experience.
+Our goal is to make the dorm selection and move-in process more interactive, visual, and useful. Instead of guessing what a room will look like from photos or floor plans, students can actually explore it and experiment with different setups.
 
-## SYNOPSIS
-We are aiming to build an AR platform that recreates real dorm spaces, starting with freshman housing at Stanford. Users will be able to walk through these rooms digitally, interact with the space, and personalize them through decoration and layout ideas. Our goal is to make the housing experience more immersive, informative, and personal.
+## Problem
+Incoming freshmen often have very limited information about what their dorm room will actually feel like. Static photos and basic dimensions do not help much with planning furniture, storage, or room layout. This makes move-in more stressful and leaves students less prepared.
 
-## TEAM MEMBER MATRIX & CONTACT
+## Solution
+TreeView gives students an interactive way to preview and design their dorm room before arriving on campus. By recreating freshman dorms in a digital environment, users can:
+- view room layouts more clearly
+- understand how much space they have
+- experiment with different room setups
+- plan how they want their room to look and function
 
-| Member | Photo | Skills / Expertise | Personal Traits | Desired Growth | Gaps / Weaknesses | Email (@stanford.edu) |
-|--------|-------|--------------------|-----------------|----------------|-------------------|------------------------|
-| John Salvi | ![John Salvi Photo](https://drive.google.com/file/d/1EHPTxyICVz3y77RWS8dQp9fjf6V5lLdj/view?usp=sharing) | Blender, Capture, SDK integration | Hardworking, Flexible | Simulation | Computer Architecture | jsalvi05 |
-| Joey Tenesaca | ![Joey Tenesaca Photo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqLJx80eb-kajlMbVi2lhkxNDputaAdtRpBg&s) | Data Analytics, ML, Systems | Flexible | 3D Interactive Spaces | Art / Visuals | joeytene |
-| Member 3 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
-| Member 4 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
-| Member 5 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
+## Initial MVP
+For the first version of TreeView, we are focusing on:
+- Stanford freshman dorm rooms
+- mobile-friendly web access
+- interactive room viewing
+- basic room customization and design tools
 
-## AREAS OF EXPERTISE
-- AR / 3D visualization
-- Frontend / UI
-- Backend / data handling
-- Design / user experience
-- Project organization
+As the project develops, we hope to expand the realism, interactivity, and number of supported dorm spaces.
 
-## GAPS WE NEED TO FILL
-- More Unity / AR implementation experience
-- Better dorm modeling / asset creation
-- More user testing and validation
-- Stronger integration between interactive design and engineering
+## Users
+Our primary users are:
+- incoming Stanford freshmen
+- frosh preparing for move-in
+- students who want to plan their room layout in advance
 
-## THEME
-AR
+## Team
+- **Rishi Sadanandan** — rishi27@stanford.edu
+- **John Salvi** — jsalvi05@stanford.edu
+- **Joey Tenesaca** — joeytene@stanford.edu
+
+## Project Focus
+TreeView sits at the intersection of:
+- 3D room visualization
+- AR/VR-inspired spatial exploration
+- web-based design tools
+- user-centered dorm planning
+
+## Why This Matters
+Moving into a dorm is one of the first major transitions for a new student. TreeView helps make that transition easier by giving students more confidence, better information, and a stronger sense of control over their future living space.
