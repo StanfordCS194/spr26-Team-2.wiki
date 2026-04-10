@@ -2,8 +2,8 @@
 
 ![Team Logo](https://img.freepik.com/free-vector/isolated-tree-house_1308-26299.jpg?semt=ais_hybrid&w=740&q=80)
 
-**Team Name:** Discover  
-**Theme Music:** [Insert song title here](INSERT_LINK_HERE)
+**Team Name:** Treeview 
+**Theme Music:** [Bohemian Rhapsody](https://open.spotify.com/track/6l8GvAyoUZwWDgF1e4822w?si=c5ccd8b3dc3444d3)
 
 Treeview aims to transform the housing experience by making it more personal, interactive, and immersive. We are building an AR platform and recreation of dorms—starting with freshman dorms at Stanford for our initial MVP—that allows users to explore rooms interactively and decorate them. We are a team of coders working to make housing easier to imagine, customize, and experience.
 
