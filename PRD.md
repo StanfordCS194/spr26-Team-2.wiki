@@ -209,3 +209,18 @@ Shows:
 - Number of roommates
 
 **Priority:** Must-have
+
+### Feature 6: User Photo Submission
+
+**What it does:**
+- Lets students submit photos of their room
+- Sends photos for review before they appear on the website
+
+**Why it matters:**
+Helps TreeView grow with real student content
+
+**Priority:** Should-have
+
+#### Feature 6.1
+- Simple photo upload form
+- Basic approval flow before publishing
