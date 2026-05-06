@@ -1,3 +1,5 @@
+<!-- Score box-->
+<img width="435" height="277" alt="Screenshot 2026-05-05 at 7 34 40 PM" src="https://github.com/user-attachments/assets/46c718e8-3aa5-45d6-902a-4dbb8e31832e" />
 
 
 <!-- OKRs box -->
