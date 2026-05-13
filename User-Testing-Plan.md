@@ -1,92 +1,277 @@
-## Where we are honestly
-We want to be upfront about the state of TreeView going into this test. The current build lets a user pick a dorm (Branner) and a room category (Singles, 1-room doubles, 2-room doubles, 1-room triples, 2-room triples), shows a placeholder image of the selection, and has a "Design your own room" flow that asks the user to upload six photos of a space (N/S/E/W walls, ceiling, floor) with a "Create 3D room" button at the bottom.
-What does not yet work:
+# TreeView User Testing Plan
 
-Uploading six photos does not actually generate a 3D space. The pipeline from photos to room model is not built.
-The dorm images shown in "Current Selection" are placeholders. We do not yet have verified, high-quality photos of real Stanford dorms.
-Only Branner is wired up. The dorm dropdown does not have other freshman dorms populated with real data.
-There is no layout editor, no furniture library, and no save/share.
+**CS 194W | Midpoint Review of Work**
 
-Given that, the value of the midpoint review is not "does our 3D engine work." The value is checking whether the framing, flow, and the promise of the product land with users, so that when we build out the room generation and layout editor in the back half of the quarter, we are building the right thing.
-## Goals and expected outcomes
-What we want to learn from testers:
+## Purpose
 
-Does the framing make sense in under 10 seconds? When a freshman lands on the welcome screen, do they immediately understand what TreeView does and what they would use it for, or do they read the headline and still need us to explain?
-Is the dorm + room category model the right primary axis? Right now we ask the user to pick a dorm first, then a room category. Is that the mental model freshmen actually have, or do they think about it differently (e.g., by neighborhood, by vibe, by roommate count first)?
-Does the upload-six-photos flow feel approachable, scary, or pointless? This is our planned path to user-generated dorm content. We want to know if a real freshman would actually go take six photos of their room and upload them, or if that ask is too heavy.
-What do users expect to see after they upload? Even though the 3D generation does not work yet, we want to ask "what did you think was going to happen when you clicked Create 3D room?" The gap between expectation and what we can realistically deliver is where we need to manage scope.
-Which features feel must-have vs. could-have? From our PRD we have a layout editor, save/share, dorm info overlay, and more. We want to A/B these against testers and see which ones they actually light up about.
+This plan is designed to guide midpoint user testing for TreeView and to produce actionable feedback that can be converted into GitHub issues, PRD updates, and build priorities for the second half of the quarter.
 
-Expected outcomes for this session:
+---
 
-6–10 testers walked through the flow
-At least 3 clear, repeated points of confusion we can fix
-At least 3 feature signals (positive or negative) that change our build priorities for the second half of the quarter
-A consolidated feedback log in our shared Google Doc that we can later triage into GitHub issues for the project board
+## 1. Product Context and Alignment With Prior Work
 
-## Setup at our table
+TreeView is a mobile-friendly web application that helps incoming college students preview and plan their dorm room before move-in. Our current PRD and Customer Discovery Summary both point to the same core insight: incoming freshmen often make real move-in decisions without reliable spatial context. They may have a dorm name, a rough floor plan, scattered photos, or advice from older students, but they usually do not have a clear sense of what the room actually looks or feels like.
 
-Laptop running TreeView open to the welcome screen, reset between testers
-A second laptop or phone next to it for the tester to try the experience on mobile, since the PRD commits to mobile-first
-Printed copy of this test plan next to the laptop
-Note-taker (a teammate) with the shared Google Doc open
-Quick one-liner script ready: "We are building a tool for incoming freshmen to preview their dorm before move-in. It is super early. Take a few minutes to use it however feels natural, and just talk out loud as you go. Anything you say is useful, especially the harsh stuff."
+The target user remains incoming freshmen preparing for dorm move-in. This testing plan is aligned with that focus. We are not testing TreeView as a general interior design tool yet. We are testing whether the current prototype helps users understand the value of previewing and planning a dorm room, and whether the new upload-to-3D pipeline feels like a credible way to support more schools and more room types over time.
 
-## What we ask testers to do
-We are going light-touch on directions so we can see what people do unprompted, but we have one fallback prompt if someone freezes.
-Primary prompt (give first):
+---
 
-"Pretend you are an incoming Stanford freshman in July, you just got your housing assignment, and a friend sent you this link. Spend 4–6 minutes exploring however you want, and talk out loud about what you are thinking, what you expect to happen, and what is confusing."
+## 2. What Has Changed Since the Earlier Prototype
 
-Fallback prompt (if the tester gets stuck or is too quiet):
+Since the earlier customer discovery and PRD drafts, we have made several important product changes that this test plan now reflects:
 
-"Try picking a dorm and a room type, then try the 'Design your own room' section as if you had photos of your actual room."
+- Users can upload six files or photos representing a room from wherever they are, including:
+  - North wall
+  - South wall
+  - East wall
+  - West wall
+  - Ceiling
+  - Floor
+- The product now includes a flow that is intended to create a 3D version of the user’s space from those six uploads.
+- This upload flow is now part of our broader pipeline for expanding TreeView beyond one manually modeled Stanford dorm.
+- If the flow works, students at other schools could eventually generate or contribute room representations without our team having to model every room manually.
+- The interface has been improved to work on both mobile and web.
+- The current prototype still includes a dorm and room-category selection flow, currently centered on Branner and several room categories.
+- The upload flow is now just as important to test because it represents the scalable content strategy for future versions.
 
-We also ask a few specific questions at the end, regardless of what they did during the session:
+---
 
-In one sentence, what do you think this product is for?
-Would you actually use this before move-in? Why or why not?
-If you had to pick one thing for us to build next, what would it be?
-What did you assume was going to happen when you clicked "Create 3D room"?
-On a 1–10 scale, how much does this feel like something a freshman would trust to plan their actual room?
+## 3. Current Prototype State
 
-## Feedback capture
-We are using a shared Google Doc as the primary capture mechanism. One teammate is the dedicated note-taker for the whole session so the formatting and tagging stay consistent. The doc is structured the same way for every tester so we can spot patterns afterward.
-The Google Doc has one section per tester with this template:
-Tester N — [year, e.g., "sophomore"] — [time]
+The current TreeView build allows a user to:
 
-Observed behavior:
-- (what they clicked, where they paused, where they got stuck)
+- Land on a welcome screen and understand the general product concept.
+- Use TreeView on both web and mobile-sized screens.
+- Select Branner as the currently available dorm.
+- Select a room category, including:
+  - Singles
+  - One-room doubles
+  - Two-room doubles
+  - One-room triples
+  - Two-room triples
+- View a current-selection area with placeholder imagery for the selected dorm or room type.
+- Enter a **Design Your Own Room** flow.
+- Upload six room files/photos from wherever they are:
+  - North wall
+  - South wall
+  - East wall
+  - West wall
+  - Ceiling
+  - Floor
+- Click a button intended to create a 3D version of the uploaded space.
 
-Quotes / talk-aloud:
-- "..."
+The following parts are still limited or not fully implemented:
 
-End-of-session answers:
-- One-sentence pitch:
-- Would they use it:
-- Build next:
-- Expectation for "Create 3D room":
-- Trust rating (1–10):
+- The upload-to-3D pipeline is early and should be treated as a prototype experience rather than a polished production feature.
+- The dorm images shown in the current selection area are placeholders rather than verified, high-quality photos of real Stanford rooms.
+- Only Branner is currently wired up with the full selection flow.
+- Other freshman dorms are not yet populated with real data.
+- The full layout editor, furniture library, and save/share experience are not yet complete.
 
-Tags: [bug] [ux-confusion] [feature-signal+] [feature-signal-] [enhancement] [out-of-scope]
-After the session we triage the doc: anything tagged bug, enhancement, or ux-confusion gets converted into a GitHub issue with the same label so it lands on the project board. Feature signals and quotes stay in the doc and feed the Midpoint Review — Results writeup.
-Why a Google Doc over passive logging or a form: testers are at our table for only a few minutes each, and we are not going to instrument analytics this week. The doc is fast, flexible, and lets the note-taker capture tone and quotes alongside the click path, which is the data we actually care about right now.
-## When we intervene
-Default is: let the tester struggle. If they get visibly frustrated for more than 30 seconds or say "I don't know what to do," we step in with the fallback prompt. We do not explain features unless they explicitly ask, because the confusion itself is data.
-One exception: we proactively tell testers up front that the "Create 3D room" button does not actually generate a room yet, because we do not want them thinking the product is broken. We frame it as "we want to know what you expected to see, so we can build the right thing."
-## What we are A/B-ing if we have time
-If a tester is fast and willing to go longer, we have two soft A/B questions ready:
+**Testing implication:** Because the full product is not complete yet, this midpoint test is focused on user understanding, expectation-setting, trust, workflow clarity, and feature prioritization. We are not trying to claim that the finished 3D modeling engine or full room planner is done. We are trying to learn whether the current direction is the right one to build out.
 
-Dorm-first vs. room-type-first ordering. Show the current flow (dorm → room type), then verbally describe the inverse ("imagine if you picked 'I want a single' first, then saw which dorms have singles"). Ask which mental model feels more natural.
-Real photos vs. clean 3D model. Verbally pitch two alternative directions for what "Current Selection" could show: (a) high-quality real photos of the actual dorm room, or (b) a clean modeled 3D room you can rotate. Ask which one they would trust more for actual move-in planning.
+---
 
-These are verbal mockups, not in the build, but the signal is useful for prioritizing the next two sprints.
-## What we will document after the session
-In a follow-up wiki page titled Midpoint Review — Results:
+## 4. Main Goals for This Test
 
-Number of testers and rough demographics (year, has-lived-in-a-dorm, etc.)
-The triaged GitHub issue list, linked
-Top 3–5 patterns we saw across testers
-What surprised us, what got validated, what got invalidated
-Action items going into the second half of the quarter, with owners
-An honest "what we would do differently next time we run a user test"
+| Goal | What We Want to Learn |
+|---|---|
+| Product understanding | Can a new user understand within about 10 seconds that TreeView helps incoming students preview and plan a dorm room before move-in? |
+| Dorm and room-category flow | Does selecting a dorm and then a room category match how incoming freshmen think about housing, or would they rather start with room type, roommate count, neighborhood, or something else? |
+| Upload flow clarity | Do users understand why TreeView asks for six room photos/files, and does the upload flow feel manageable rather than confusing or too much work? |
+| 3D creation expectations | What do users expect to happen after they click the button to create a 3D version of their space? Does the wording set the right expectation? |
+| Trust and realism | What would make users trust TreeView enough to use it for actual move-in planning: real dorm photos, clean 3D models, dimensions, labels, or a combination? |
+| Mobile and web usability | Does the experience feel usable on both a laptop and mobile screen, and are there any layout or navigation issues specific to either device? |
+| Next-build priorities | Which planned features matter most next: realistic dorm models, upload-to-3D, layout editing, save/share, room details, furniture presets, or onboarding improvements? |
+
+---
+
+## 5. Expected Outcomes
+
+- 6-10 testers complete the flow during the midpoint review.
+- At least 3 repeated points of confusion are identified.
+- At least 3 repeated feature-priority signals are identified.
+- At least 5 trust ratings and 5 likelihood-to-share ratings are collected.
+- At least 5 responses are collected about whether six uploads feels reasonable.
+- A consolidated feedback log is created in a shared Google Doc.
+- Bugs, UX issues, and enhancement requests are triaged into GitHub issues or project-board items.
+- The team leaves the midpoint review with a clear second-half build plan.
+
+---
+
+## 6. Testing Setup
+
+- Laptop running TreeView, reset to the welcome screen between testers.
+- Phone or mobile-sized browser view available so testers can experience the mobile-first version.
+- Printed or easily visible copy of this user testing plan at the table.
+- One teammate acting as facilitator.
+- One teammate acting as dedicated note-taker.
+- Shared Google Doc open for consistent feedback capture.
+- GitHub project board ready for post-test triage.
+- Optional backup screenshots or mock screens in case the live app has a temporary issue.
+
+---
+
+## 7. Welcome and Orientation Script
+
+We will start every test with the same short script so that each tester receives the same context:
+
+> Thanks so much for helping us test TreeView. We are building a tool for incoming freshmen to preview and plan their dorm room before move-in. The prototype is still early, so we are mostly testing what makes sense, what is confusing, and what you would expect the product to do. Please talk out loud as you use it. Harsh feedback is genuinely useful.
+
+We will also add this clarification before they begin:
+
+> One note: the upload-to-3D flow is still an early prototype. We are especially interested in whether the six-upload process makes sense and what you expect to happen when TreeView creates a 3D version of your space.
+
+---
+
+## 8. Primary User Task Flow
+
+### Primary Prompt
+
+We will give testers this prompt first:
+
+> Pretend you are an incoming Stanford freshman in July. You just got your housing assignment, and a friend sent you this link. Spend 4-6 minutes exploring TreeView however you naturally would. Please talk out loud about what you think the product does, what you expect to happen, and anything that feels confusing.
+
+### Fallback Prompt
+
+If the tester gets stuck or is too quiet, we will use this prompt:
+
+> Try selecting a dorm and room type. Then try the Design Your Own Room flow as if you had six photos or files of your actual room.
+
+---
+
+## 9. What We Will Observe
+
+- Whether the tester understands the product within the first 10 seconds.
+- What they click first and whether they naturally follow the intended flow.
+- Whether the dorm-first and room-category selection makes sense.
+- Where they pause, hesitate, or seem confused.
+- Whether the interface feels usable on the device they are using.
+- Whether they understand why six uploads are requested.
+- Whether six uploads feels reasonable, annoying, or unrealistic.
+- What they expect the uploaded files/photos to become.
+- What they expect after clicking the create-3D-space button.
+- Whether they mention trust, realism, room accuracy, dimensions, or labels.
+- Whether they ask for features like layout editing, furniture, save/share, roommate collaboration, or real photos.
+
+---
+
+## 10. End-of-Test Questions
+
+1. In one sentence, what do you think TreeView is for?
+2. Would you actually use this before move-in? Why or why not?
+3. What part of the product felt most useful?
+4. What part felt most confusing or least useful?
+5. Did the dorm and room-category selection flow match how you would think about housing?
+6. Did the six-upload flow make sense to you?
+7. Would you personally be willing to upload six photos/files to create a 3D version of your space?
+8. What did you expect to happen after clicking the create-3D-space button?
+9. Which would you trust more for move-in planning: real dorm photos, a clean 3D model, or both?
+10. If we could only build one thing next, what should it be?
+11. On a 1-10 scale, how much would you trust TreeView to help plan your actual dorm room?
+12. On a 1-10 scale, how likely would you be to send TreeView to another incoming freshman?
+
+---
+
+## 11. Feedback Capture Method
+
+Primary feedback mechanism: a shared Google Doc maintained by one dedicated note-taker. This keeps the tester focused on the app instead of forcing them to context-switch into a form. It also lets us capture behavior, quotes, confusion points, and ratings in one consistent place.
+
+Each tester will get one section using this template:
+
+| Field | Notes |
+|---|---|
+| Tester number |  |
+| Year / role |  |
+| Has lived in Stanford dorm housing? | Yes / No |
+| Device tested | Laptop / Phone / Both |
+| Time spent |  |
+| Observed behavior | Clicks, pauses, mistakes, places they got stuck |
+| Quotes / talk-aloud notes |  |
+| One-sentence product understanding |  |
+| Most useful / most confusing parts |  |
+| Six-upload willingness |  |
+| Trust rating / share rating |  |
+| Tags | `[bug]` `[ux-confusion]` `[feature-signal+]` `[feature-signal-]` `[enhancement]` `[trust-issue]` `[mobile-issue]` `[out-of-scope]` |
+
+### Post-Test Triage
+
+After testing, anything tagged as a bug, UX confusion, mobile issue, or enhancement will be converted into a GitHub issue or project-board item. Strong feature signals and quotes will be kept in the feedback doc and referenced in the Midpoint Review Results writeup.
+
+---
+
+## 12. When We Will Intervene
+
+Our default is to let the tester explore without help, because confusion is useful data. We will intervene only if:
+
+- The tester is stuck for more than about 30 seconds.
+- The tester explicitly asks what to do.
+- The tester cannot continue without clarification.
+- The confusion is no longer producing useful learning.
+
+If we intervene, we will use the fallback prompt rather than explaining the full product. We do not want to accidentally sell the idea during the test; we want to see what the interface communicates on its own.
+
+---
+
+## 13. Lightweight A/B Tests and Comparison Questions
+
+| Comparison | What We Want to Learn |
+|---|---|
+| Dorm-first vs. room-type-first | Current flow: pick a dorm, then choose a room type. Alternative flow: pick single/double/triple first, then see available dorms. We will ask which feels more natural and why. |
+| Real photos vs. 3D model vs. both | We will ask whether users would trust real dorm photos, a clean rotatable 3D model, or a combination for move-in planning. |
+| Prebuilt dorm models vs. upload-generated spaces | We will ask whether users would rather use models created by TreeView or upload six photos/files to generate their own 3D room. |
+| Mobile vs. web | If time allows, we will ask users to compare the experience on phone and laptop to see whether the mobile-first flow still feels natural on web. |
+
+---
+
+## 14. Success Metrics for This User Test
+
+- At least 6 completed tester sessions.
+- At least 5 trust ratings and 5 share-likelihood ratings.
+- At least 5 responses about willingness to complete six uploads.
+- At least 3 repeated UX issues.
+- At least 3 repeated feature requests or priority signals.
+- At least 5 GitHub issues or action items after triage.
+- A clear decision about what to prioritize next:
+  - Real dorm data
+  - 3D model quality
+  - Upload flow
+  - Layout editing
+  - Save/share
+  - Onboarding improvements
+
+---
+
+## 15. What We Will Document After the Session
+
+After the midpoint review, we will create a Wiki page titled **Midpoint Review — Results**. It will include:
+
+- Testing setup.
+- Number of testers and rough demographics.
+- Summary of what users did during the test.
+- Explanation and commentary on the data collected.
+- Top surprises, validations, and invalidations.
+- Main usability issues and mobile/web issues.
+- Main feature-priority signals.
+- Links to triaged GitHub issues or project-board items.
+- Conclusions and next actions.
+- What we did well and what we would do differently next time.
+- How the insights will update the PRD and next build cycle.
+
+---
+
+## 16. How We Will Use the Results
+
+- Decide whether to keep dorm-first selection or switch to a room-type-first flow.
+- Decide whether to prioritize real dorm photos, 3D models, or a combined view.
+- Evaluate whether the six-upload flow is a realistic way to scale TreeView to other schools.
+- Improve the wording and expectation-setting around creating a 3D version of a space.
+- Identify mobile/web UI issues that need to be fixed before the final demo.
+- Decide whether layout editing and save/share should remain top MVP features for this quarter.
+- Convert repeated tester feedback into concrete issues, owners, and sprint priorities.
+
+---
+
+## Bottom Line
+
+This plan tests our target user, new upload-to-3D pipeline, and mobile/web experience while producing concrete feedback for the second half of the project.
