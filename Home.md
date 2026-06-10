@@ -18,7 +18,7 @@ We are aiming to build an AR platform that recreates real dorm spaces, starting 
 | Joey Tenesaca | ![Joey Tenesaca Photo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqLJx80eb-kajlMbVi2lhkxNDputaAdtRpBg&s) | Data Analytics, ML, Systems | Flexible | 3D Interactive Spaces | Art / Visuals | joeytene |
 | Rishi Sadanandan | ![](https://media.licdn.com/dms/image/v2/D5603AQHTBs3bDE7GJA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1701659909011?e=2147483647&v=beta&t=J1vo2OakSsrx6MuOgZqYadQtcDst6QZRPESnKixRzis) | Computer Science and Entrepreneurship | Loyal | AR/VR and team building | Infrastructure | rishi27 |
 | Laolu Oguneye | ![](https://gostanford.com/imgproxy/wTyLLqqTzblcYhrMssEiieJXyBqZl18KlM3kXQt0jm0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3N0YW5mb3JkLXByb2QvMjAyNS8xMi8wMy9nem9BUFNqbjM5eThabjZ5Rll6MER1NzhnUUdzNU95dEd3V3VvcGNkLnBuZw.png) | Computer Science | Tall, Hard-working | Community based building | iOS Dev | laoluog |
-| Member 5 | ![](PHOTO_URL_HERE) | TBD | TBD | TBD | TBD | TBD |
+| Noah Turura | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScNvN0T2mXsiBDUYdzqdEYYzTpf1_JYJTE5A&s) | TBD | TBD | TBD | TBD | TBD |
 
 ## AREAS OF EXPERTISE
 - AR / 3D visualization
