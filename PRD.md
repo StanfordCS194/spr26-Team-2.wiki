@@ -3,7 +3,7 @@
 
 ## Related Documents / Links
 
-- **Live product:** https://trytreeview.com (Render web service + MongoDB Atlas)
+- **Live product:** https://spr26-team-2.onrender.com/ (Render web service + MongoDB Atlas)
 - **Team contacts:** Rishi Sadanandan (rishi27@stanford.edu), John Salvi (jsalvi05@stanford.edu), Joey Tenesaca (joeytene@stanford.edu)
 - **Repository:** https://github.com/StanfordCS194/spr26-Team-2
 - **Customer discovery summary:** GitHub Wiki page summarizing 25 real-time student interactions and prototype feedback.
