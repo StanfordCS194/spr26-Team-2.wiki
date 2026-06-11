@@ -240,16 +240,6 @@ With the product in production, measurement shifts from test-session observation
 
 ---
 
-## Risks and Open Questions
-
-- **Content authenticity:** 18 of 25 dorms currently use representative room photos rather than photos of that specific dorm — a tension with the trust promise. Needs a photography push or per-dorm crowdsourced uploads.
-- **Ephemeral uploads:** user-uploaded photos live on local disk and are wiped on redeploy (Render free tier). Needs S3/R2 object storage before heavy usage.
-- **No accounts/auth:** reviews and uploads are open endpoints; spam and abuse are possible at scale. Stanford email verification is the likely next step.
-- **Rating sparsity:** rankings degrade gracefully without ratings (neutral baseline), but legitimacy grows only as real reviews accumulate.
-- **Media in git:** panoramas are repo-hosted (~50 MB pushes); should move to object storage/CDN as content grows.
-
----
-
 ## Next Phase Planning
 
 | Workstream | Next Step | Priority |
