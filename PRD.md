@@ -1,13 +1,14 @@
 # PRD for TreeView
-**TreeView | CS 194W | Version 1.1 — Updated After Customer Discovery**
+**TreeView | CS 194W | Version 2.0 — Updated After Build Completion & Public Launch**
 
 ## Related Documents / Links
 
+- **Live product:** https://trytreeview.com (Render web service + MongoDB Atlas)
 - **Team contacts:** Rishi Sadanandan (rishi27@stanford.edu), John Salvi (jsalvi05@stanford.edu), Joey Tenesaca (joeytene@stanford.edu)
-- **Prototype / UX flows:** Figma link to be added in GitHub Wiki.
+- **Repository:** https://github.com/StanfordCS194/spr26-Team-2
 - **Customer discovery summary:** GitHub Wiki page summarizing 25 real-time student interactions and prototype feedback.
-- **Reference material:** Stanford housing pages, dorm photos, room dimensions, and student-provided move-in planning references.
-- **Engineering design:** Repository, system architecture notes, and technical spikes for 3D/mobile web rendering.
+- **Reference material:** Stanford R&DE housing data, team-captured 360° dorm panoramas, resident review sources (Reddit, Roomsurf, Stanford Daily).
+- **Engineering design:** Express + MongoDB backend, Pannellum 360° tours, Three.js room designer, Mapbox GL campus map.
 
 ---
 
@@ -16,23 +17,25 @@
 ### Press Release
 Choosing your dorm shouldn't feel like guessing.
 
-TreeView is a mobile-friendly web app that lets incoming students browse modeled dorm rooms, explore them in an interactive 3D view, and experiment with basic furniture and layout choices. Instead of relying on static visuals or word of mouth, users get a clearer sense of scale, storage, and how their room can actually function.
+TreeView is a mobile-friendly web app, live at trytreeview.com, that lets incoming students tour real rooms in all 25 Stanford undergraduate residences in 360°, compare dorms using rankings built from real resident ratings and true walking distances, and plan their own space in a true-scale 3D room designer. Students who don't know where to start take a 7-question quiz and get matched to their top three dorms; students who already have a room upload their own photos and furnish it virtually before move-in.
 
-The biggest update from customer discovery is that students care less about the technology being impressive and more about whether the room representation feels trustworthy enough to help them make real move-in decisions. That changes our MVP emphasis: **accuracy, clarity, and ease of use matter more than advanced AR features.**
+Customer discovery told us students care less about impressive technology and more about whether the room representation feels **trustworthy**. That insight shaped the final build: instead of synthetic 3D models, TreeView uses *real photographs* of real rooms — captured by the team and contributed by students — rendered as immersive, draggable panoramas. **Trust comes from authenticity, not polygon counts.**
 
 ### Mission
 Make housing decisions transparent, visual, and personalized.
 
 ### Vision
-Become the default platform universities use to showcase living spaces, extending beyond dorms into apartments, off-campus housing, and campus facilities.
+Become the default platform universities use to showcase living spaces. The first step is shipped: TreeView includes a self-serve pipeline where any school can create its own TreeView — adding residences and uploading 360° room photos — extending the product beyond Stanford without engineering involvement.
 
 ### Product Overview
 TreeView is a mobile-first application that combines:
-- Interactive 3D dorm room exploration
-- Lightweight room visualization and layout planning
-- Basic decoration and save/share functionality
+- 360° photo tours of all 25 Stanford undergraduate residences
+- An interactive satellite campus map with fly-to dorm pins and in-map tours
+- Data-driven dorm rankings, resident reviews, a dorm-match quiz, shortlists, and dorm comparison
+- A photo-to-3D room pipeline and a true-scale room designer with save/share
+- A multi-school pipeline for any campus to build its own dorm explorer
 
-Initial focus: Stanford freshman dorms (pilot), with expansion to other universities.
+Initial focus delivered: all Stanford undergraduate residences, with self-serve expansion to other universities now live.
 
 ---
 
@@ -44,10 +47,10 @@ Initial focus: Stanford freshman dorms (pilot), with expansion to other universi
 - Freshmen and transfers especially feel uncertain and anxious before move-in
 
 ### Benefit
-TreeView reduces that uncertainty by turning dorm discovery into something visual, interactive, and practical. The benefit is not just that the product looks cool; the benefit is that students can make better decisions with more confidence before move-in, leading to:
-- Better move-in preparation
-- Less stress and guesswork around what to bring
-- More excitement and ownership over their future space
+TreeView reduces that uncertainty by turning dorm discovery into something visual, interactive, and practical. Students can make better decisions with more confidence before move-in, leading to:
+- Better move-in preparation — see the actual room category, plan furniture at true scale
+- Less stress and guesswork — real resident reviews and real walking distances replace rumor
+- More excitement and ownership over their future space — a saved, shareable room plan
 
 ---
 
@@ -58,57 +61,57 @@ TreeView reduces that uncertainty by turning dorm discovery into something visua
 - Students are already used to tools like Google Maps and Zillow 3D tours
 - The status quo — floor plans, inconsistent photos, word of mouth — is fragmented and low-information
 
-### Initial Opportunity (Realistic)
-Start with 10–15 Stanford freshman dorm rooms. Target: incoming freshmen preparing for move-in.
+### Initial Opportunity (Achieved)
+Original target: 10–15 Stanford freshman dorm rooms. Shipped: 360° coverage of all 25 undergraduate residences (7 dorms with dedicated multi-scene tours, the remainder with representative room panoramas), deployed to production.
 
 ### TAM (Long-term)
-~20M college students in the U.S. Expand into off-campus housing, student apartments, and roommate planning tools.
+~20M college students in the U.S. The multi-school pipeline is the wedge: every school that builds its own TreeView becomes a new content base, with expansion into off-campus housing, student apartments, and roommate planning tools.
 
-### By June Goal (Class Scope)
-Fully working prototype for 3–5 dorms with 1–2 room types each, basic layout customization, and a save/share feature if time allows.
+### By June Goal (Class Scope) — Exceeded
+Original goal: working prototype for 3–5 dorms with 1–2 room types each, basic layout customization, save/share if time allows. Delivered: a deployed full-stack product with 25 dorms, database-backed reviews/rankings/designs, a user photo-upload pipeline, and multi-school support.
 
 ---
 
 ## User Segments
 
-**Primary user:** Incoming Stanford freshmen preparing for dorm move-in. This is the user segment we validated through customer discovery and the one we are prioritizing for the MVP.
+**Primary user:** Incoming Stanford freshmen preparing for dorm move-in. This is the user segment we validated through customer discovery and built the MVP for.
 
 **Desperate user:** An incoming freshman who is excited but anxious about move-in and wants to understand the room before deciding what to bring, what to buy, and how to set it up.
 
-**Secondary user:** Roommates, parents, or family members helping coordinate move-in decisions, packing, purchases, or room setup.
+**Secondary user:** Roommates, parents, or family members helping coordinate move-in — served directly by shareable shortlists, room designs, and upload links.
 
-**Future user:** Students at other universities, renters, or housing organizations that want a better way to preview and plan rooms before arrival.
+**New user segment (shipped):** Students and housing staff at other universities, who can create their school's TreeView and seed it with 360° room photos without any engineering work.
 
-The core use cases we want to nail are: quickly finding a relevant room type, exploring it from a phone in a way that feels spatial rather than flat, testing a few layout options, and leaving with a saved plan that makes move-in easier.
+The core use cases we nailed: quickly finding a relevant dorm and room type, exploring real rooms from a phone in a way that feels spatial rather than flat, testing furniture layouts at true scale, and leaving with a saved plan that makes move-in easier.
 
 ---
 
-## Core Use Cases (What We Will Nail)
+## Core Use Cases (What We Nailed)
 
-- "What does this dorm actually look like?"
-- "How big is a typical room?"
-- "Where would my bed/desk go?"
-- "Which dorm should I choose?"
+- "What does this dorm actually look like?" → 360° tours for every dorm
+- "Which dorm should I choose?" → quiz, rankings, reviews, comparison, campus map
+- "How far is everything?" → per-dorm walking distances to key campus spots
+- "Where would my bed/desk go?" → true-scale room designer with real furniture dimensions
 
 ---
 
 ## Customer Discovery Signals
 
-We tested an early website prototype with 25 students in real time. The prototype included the basic product flow and an example 3D room exploration experience. The strongest signal was that students responded very positively to the overall idea, but wanted better visual realism before they would fully trust the product for actual planning.
+We tested an early website prototype with 25 students in real time. The strongest signal was that students responded very positively to the overall idea, but wanted better visual realism before they would fully trust the product for actual planning. Every signal below now maps to something shipped.
 
-| Discovery Signal | Data / Observation | PRD Decision |
+| Discovery Signal | Data / Observation | What Shipped |
 |---|---|---|
-| Overall interest | Average overall idea rating was 8.9/10; 21 students said they would use it before move-in. | Keep incoming freshmen as the first target segment. |
-| Need for realism | 20 students asked for more realistic dorm models or better room accuracy. | Prioritize accurate room models and spatial fidelity over advanced AR scope. |
-| Customization interest | 17 students were most interested in decoration/customization. | Keep basic layout editing in MVP, but constrain it to simple presets and a small furniture library. |
-| Flow confusion | 6 students were confused by some part of the prototype flow. | Simplify onboarding, navigation, and labels in the next prototype. |
-| Expansion potential | 11 students suggested use cases beyond dorms. | Stay focused on dorms now but keep the architecture flexible for future housing contexts. |
+| Overall interest | Average overall idea rating was 8.9/10; 21 students said they would use it before move-in. | Full product shipped to production at trytreeview.com, targeting incoming freshmen. |
+| Need for realism | 20 students asked for more realistic dorm models or better room accuracy. | Pivoted from synthetic 3D models to real 360° photography of actual rooms. |
+| Customization interest | 17 students were most interested in decoration/customization. | True-scale room designer: scale calibration, floor tracing, 22-item real-dimension furniture library. |
+| Flow confusion | 6 students were confused by some part of the prototype flow. | New guided Home onboarding (quiz / map / rankings fork), journey-staged navigation (Discover → Evaluate → Plan), no dead-end pages. |
+| Expansion potential | 11 students suggested use cases beyond dorms. | Multi-school pipeline shipped; the architecture is school-agnostic. |
 
 ---
 
 ## Value Proposition / Differentiators
 
-TreeView's core value is clarity. It helps users go from "I think this room might work" to "I understand this space and already know how I want to set it up."
+TreeView's core value is trustworthy clarity. It helps users go from "I think this room might work" to "I've seen it, I've read what residents say, and I already know where my desk goes."
 
 **TreeView helps students preview and plan their dorm room before move-in so they can make better decisions with more confidence.**
 
@@ -116,29 +119,33 @@ TreeView's core value is clarity. It helps users go from "I think this room migh
 
 | Current Option | Limitation | TreeView Advantage |
 |---|---|---|
-| PDFs / floor plans | Hard to visualize | Interactive 3D exploration |
-| Google Images | Inconsistent, outdated | Structured, verified room models |
-| Campus tours | Limited access | On-demand, anytime, from your phone |
-| Generic room design tools | Not built around real dorm layouts | Real Stanford dorm context + planning |
+| PDFs / floor plans | Hard to visualize | Real 360° room tours, draggable on any phone |
+| Google Images | Inconsistent, outdated | Structured per-dorm coverage + resident reviews and ratings |
+| Campus tours | Limited access | On-demand, anytime, every dorm |
+| Generic room design tools | Not built around real dorm layouts | Designer calibrated to your actual room's photos at true scale |
+| Word of mouth | Anecdotal, biased | Rankings computed from real ratings + real walking distances |
 
 ---
 
 ## Functional Requirements
 
-TreeView should let a user identify a dorm room, explore it in a clear 3D/mobile view, customize a basic room layout, and save or share the result. The product should feel lightweight enough to use on a phone but still useful enough to meaningfully reduce uncertainty about the space.
+TreeView lets a user identify a dorm, explore real rooms in a 360°/3D mobile view, customize a room layout at true scale, and save or share the result. The product is lightweight enough to use on a phone but useful enough to meaningfully reduce uncertainty about the space.
 
-After customer discovery, the most important requirement is not perfect photorealism or advanced AR. It is giving users a trustworthy enough representation of a room that they can plan with it. If time becomes tight, accurate room exploration and basic design interactions are must-haves. Advanced AR, richer assets, and deeper collaboration features are valuable but secondary.
+The discovery insight held through the build: the most important requirement was not photorealism or AR — it was a trustworthy representation students can plan with. Real photography met that bar.
 
-| Functionality | Freshmen | Helpers | User Story | Priority |
-|---|---|---|---|---|
-| Dorm explorer | Yes | Yes | See the room before move-in. | Must |
-| Accurate room model | Yes | Yes | Trust that the room representation is close enough to reality to plan around. | Must |
-| Simple navigation / onboarding | Yes | Yes | Understand how to use the prototype without much explanation. | Must |
-| Layout editor | Yes | Yes | Test furniture setups and basic room arrangements. | Must |
-| Dorm details | Yes | Yes | Check dimensions, included furniture, and practical move-in tips. | Should |
-| Save/share plan | Yes | Yes | Share a layout with a roommate or family member. | Should |
-| User photo submission | Yes | No | Submit real room photos to help grow the platform's content. | Should |
-| Immersive / AR-style view | Yes | No | Better judge scale and feel more present in the room. | Could |
+| Functionality | Freshmen | Helpers | User Story | Priority | Status |
+|---|---|---|---|---|---|
+| Dorm explorer w/ 360° tours | Yes | Yes | See the room before move-in. | Must | ✅ Shipped — all 25 dorms |
+| Trustworthy room representation | Yes | Yes | Trust the representation enough to plan around it. | Must | ✅ Shipped — real photography |
+| Simple navigation / onboarding | Yes | Yes | Understand the product without explanation. | Must | ✅ Shipped — guided Home flow |
+| Layout editor | Yes | Yes | Test furniture setups and room arrangements. | Must | ✅ Shipped — true-scale designer with auto-save/resume |
+| Dorm details | Yes | Yes | Check room types, category, walk times, reviews. | Should | ✅ Shipped — unified dorm detail page |
+| Save/share plan | Yes | Yes | Share a layout with a roommate or family member. | Should | ✅ Shipped — shareable designs, uploads, shortlists |
+| User photo submission | Yes | No | Submit real room photos to grow platform content. | Should | ✅ Shipped — 6-photo or 360° panorama pipeline |
+| Resident reviews & ratings | Yes | Yes | Know what residents really think. | Should (added) | ✅ Shipped — curated + user-submitted with stars |
+| Dorm rankings | Yes | Yes | Compare all dorms at a glance on real data. | Should (added) | ✅ Shipped — rating/distance-driven scoring |
+| Multi-school support | No | No | Any campus builds its own TreeView. | Could | ✅ Shipped — school → residences → uploads |
+| Immersive / AR-style view | Yes | No | Feel more present in the room. | Could | Deferred — 360° panoramas met the trust bar |
 
 ---
 
@@ -146,87 +153,100 @@ After customer discovery, the most important requirement is not perfect photorea
 
 ### Feature 1: Interactive Dorm Explorer
 
-This feature lets users select a Stanford dorm room model and explore it in an interactive 3D environment from their phone or laptop. It solves the problem of not being able to translate static photos and floor plans into an intuitive understanding of the actual room. This is the foundation of the product; without it, TreeView loses its core value.
+Users select any of the 25 Stanford undergraduate residences and explore real rooms in a draggable 360° view from their phone or laptop. This solves the problem of translating static photos and floor plans into an intuitive understanding of the actual room, and it remains the foundation of the product.
 
-For the MVP, this should support at least a small set of freshman room types, intuitive camera/navigation controls, and enough visual fidelity that users can trust the space. "Trustworthy enough to plan around" is the bar we care about most.
+The shipped version exceeded the MVP bar: every dorm has a working tour (7 with dedicated multi-scene tours with scene-to-scene hotspot navigation, the rest with representative room panoramas), and the explorer is reachable from the campus map, rankings, quiz results, and shortlist.
 
 #### Feature 1.1: Room Selection, Navigation, and Spatial Cues
-- Choose a dorm or room type from a simple selection interface
-- Rotate or pan through the 3D space intuitively
-- View basic reference information: relative scale, furniture position, key constraints
-- Labels, dimensions, and simple instructions make the model feel informative without overcomplicating the experience
+- Choose a dorm from the dorm detail page picker, the campus map pins, rankings rows, or quiz results — all paths stay in sync
+- Rotate/pan through the 360° space intuitively, with zoom and fullscreen controls
+- View room categories per dorm (singles through 3-room triples), category labels, and walking distances inline
+- The interactive Mapbox satellite campus map flies to each dorm pin and previews its tour without leaving the map
 
 ### Feature 2: Room Designer / Layout Editor
 
-This feature lets users personalize a room by moving or placing furniture and trying different setups. It turns TreeView from a viewing tool into a planning tool, directly addressing the practical planning problem students face before move-in.
+Turns TreeView from a viewing tool into a planning tool. Users calibrate the room's true scale (camera height + 1 m reference), trace the floor outline, and place furniture from a 22-item library where every piece has real-world dimensions — so a bed that fits on screen fits in real life.
 
-#### Feature 2.1: Basic Customization, Presets, and Save/Share
-- Select from a limited furniture library and reposition items
-- Apply a few preset layouts
-- Save or share a final design
-- Scope constraint: this is not a full interior design suite — enough flexibility to meaningfully compare options while keeping the build realistic for the course timeline
+#### Feature 2.1: Customization, Persistence, and Save/Share
+- Select from a 22-piece furniture library (beds, desks, chairs, sofas, storage) and drag/rotate items at true scale
+- Designs auto-save on every change with a visible "Saved" indicator; reopening the same room resumes the design
+- A "Change room" action returns to the room chooser without losing work; designs are shareable via link
+- Scope held: this is a planning tool, not a full interior design suite
 
-### Feature 3: Simplified Prototype Flow
+### Feature 3: Guided Onboarding Flow
 
-Customer discovery showed that some users needed extra explanation to understand the prototype flow. The next build should make the first-time experience immediately clear.
+Customer discovery showed flow confusion; the shipped build replaces the flat feature menu with a guided journey.
 
-- Add a short first-use explanation or guided prompt
-- Use clearer labels for room selection, 3D exploration, and layout editing
-- Reduce the number of clicks needed to reach the room view
-- Make the save/share action visible but not distracting
+- A Home landing page forks users by intent: "Help me find my match" (quiz), "Explore the map," or "See the rankings"
+- Navigation is staged by journey: Discover → Evaluate → Plan your room → Beyond Stanford
+- The 7-question dorm-match quiz produces top-3 matches that link directly into each dorm's detail page
+- Every page ends with a next step — no dead ends
 
-### Feature 4: Dorm Info Overlay
+### Feature 4: Dorm Detail Page (Info + Reviews + Distances)
 
-Shows contextual information alongside the room view:
-- Room type and approximate size
-- Number of roommates
-- Included furniture and practical move-in tips
+One consolidated page per dorm:
+- Room categories offered, residence type, and a 360° tour
+- Walking distances to Main Quad, Green Library, Arrillaga, Tresidder, and Maples
+- Resident reviews: curated quotes from real sources plus user-submitted reviews with star ratings
+- Per-dorm notes, shortlist star, and side-by-side dorm comparison
 
-**Priority:** Must-have
+**Priority:** Must-have — ✅ Shipped
 
 ### Feature 5: User Photo Submission
 
-Lets students submit photos of their own room for review before they appear on the platform. Helps TreeView grow with real, verified student content over time.
+Students submit photos of their own room — either six wall photos or a single 360° panorama — which render as navigable 3D rooms with shareable links.
 
-- Simple photo upload form
-- Basic approval flow before publishing
+- Drag-and-drop upload with validation (format, size, wall assignment)
+- Uploads persist to MongoDB with metadata; rooms are viewable, designable, and shareable
 
-**Priority:** Should-have
+**Priority:** Should-have — ✅ Shipped
+
+### Feature 6: Multi-School Pipeline (New)
+
+Any school can build its own TreeView with no engineering involvement:
+- Create a school (name + location) or join an existing one
+- Add residences, then upload 360° room panoramas per residence
+- Rooms appear instantly as draggable 360° tours for anyone browsing that school
+
+**Priority:** Could-have stretch goal — ✅ Shipped
 
 ---
 
 ## MVP Scope and Non-Goals
 
-**In scope for the MVP:** One or more Stanford freshman dorm room models, mobile-friendly 3D exploration, basic room details, simple layout customization, and a save/share flow if time allows.
+**Shipped scope:** 360° tours for all 25 Stanford undergraduate residences, guided onboarding, campus map, review/distance-driven rankings, resident reviews, dorm-match quiz, true-scale room designer with persistence and sharing, user photo uploads, and the multi-school pipeline — live at trytreeview.com.
 
-**Out of scope for the MVP:** Fully photorealistic rendering, a complete database of every Stanford dorm room, complex furniture purchasing flows, multi-user real-time collaboration, and full physics-based AR features that would slow down the core room explorer.
+**Still out of scope:** Fully photorealistic 3D reconstruction, furniture purchasing flows, multi-user real-time collaboration, physics-based AR, and user accounts/authentication.
 
-**Reasoning:** Customer discovery showed that the highest-value next step is improving realism and usability, not expanding into every possible feature.
+**Reasoning:** Customer discovery showed the highest-value path was trustworthy realism and usability. Real photography delivered that without the technical weight of AR or photogrammetry.
 
 ---
 
 ## Success Metrics and Measurement Plan
 
-Our first prototype test relied on numeric ratings, verbal feedback, and behavioral observations. For the next version, we want to collect more objective usage data so we can see how people actually use the product instead of only asking what they think.
+With the product in production, measurement shifts from test-session observation to real usage data.
 
 | Metric | Why It Matters | Target / Directional Goal |
 |---|---|---|
-| Time spent in 3D room view | Shows whether users actually engage with the explorer. | Users spend enough time to inspect the room rather than bouncing immediately. |
-| Rooms or views explored | Shows whether users understand navigation and want to compare spaces. | Users explore at least one room view without needing major guidance. |
-| Layout actions taken | Shows whether customization is useful rather than decorative. | Users try at least one furniture or preset layout action. |
-| Save/share attempts | Shows whether the product produces an output worth keeping or sending. | A meaningful share of users save or share a room plan. |
-| Post-test ratings | Lets us compare against the first test. | Improve visual quality and functionality scores from the first prototype. |
-| Confusion points | Shows whether the flow is getting simpler. | Reduce the number of users confused by the prototype flow. |
+| Time spent in 360° tours | Shows whether users actually engage with the explorer. | Users inspect rooms rather than bouncing immediately. |
+| Dorms explored per session | Shows comparison behavior and navigation clarity. | Users explore at least two dorms per session. |
+| Quiz completion rate | Shows onboarding effectiveness for unsure users. | Majority of quiz starters reach the results page. |
+| Reviews and ratings submitted | Trust flywheel — ratings directly feed the rankings. | Growing weekly review submissions. |
+| Designer save/resume rate | Shows planning value beyond browsing. | Returning users resume saved designs. |
+| Photo uploads (Stanford + other schools) | Content growth engine. | Sustained user-contributed room coverage. |
+| Schools created | Expansion signal for the multi-school pipeline. | First non-Stanford school with real content. |
+
+**Next instrumentation step:** lightweight server-side event logging (page views, tour opens, quiz funnel) — the API layer makes this straightforward.
 
 ---
 
 ## Risks and Open Questions
 
-- Can we create room models accurate enough for students to trust within the course timeline?
-- Can the 3D experience feel smooth on mobile without becoming too technically heavy?
-- How much customization is enough to feel useful without turning the MVP into a broad interior design tool?
-- Will users still find the product valuable if we start with only a small set of representative Stanford dorm rooms?
-- What is the best way to collect more objective usage data while keeping the prototype lightweight?
+- **Content authenticity:** 18 of 25 dorms currently use representative room photos rather than photos of that specific dorm — a tension with the trust promise. Needs a photography push or per-dorm crowdsourced uploads.
+- **Ephemeral uploads:** user-uploaded photos live on local disk and are wiped on redeploy (Render free tier). Needs S3/R2 object storage before heavy usage.
+- **No accounts/auth:** reviews and uploads are open endpoints; spam and abuse are possible at scale. Stanford email verification is the likely next step.
+- **Rating sparsity:** rankings degrade gracefully without ratings (neutral baseline), but legitimacy grows only as real reviews accumulate.
+- **Media in git:** panoramas are repo-hosted (~50 MB pushes); should move to object storage/CDN as content grows.
 
 ---
 
@@ -234,15 +254,15 @@ Our first prototype test relied on numeric ratings, verbal feedback, and behavio
 
 | Workstream | Next Step | Priority |
 |---|---|---|
-| Modeling | Replace the example room with a more accurate Stanford freshman dorm model or a clearly labeled representative model. | High |
-| UX flow | Simplify onboarding, room selection, and 3D navigation. | High |
-| Customization | Add or refine basic layout presets and a small furniture library. | Medium |
-| Measurement | Instrument basic events such as time in room view, interactions, layout actions, and save/share attempts. | High |
-| Content | Set up user photo submission flow for future verified student-submitted room photos. | Low |
+| Content | Replace representative photos with real per-dorm photography; run per-dorm photo drives. | High |
+| Trust & safety | Stanford email verification for reviews; basic rate limiting on open endpoints. | High |
+| Infrastructure | Move uploads and panoramas to object storage (S3/R2); add event instrumentation. | High |
+| Accounts | Cross-device persistence beyond browser-keyed profiles. | Medium |
+| Multi-school growth | Onboard one real non-Stanford school as a pilot. | Medium |
 | Wiki / documentation | Keep the Customer Discovery Summary and PRD linked and updated in the GitHub Wiki. | Medium |
 
 ---
 
-## Final Product Direction After Customer Discovery
+## Final Product Direction After Launch
 
-TreeView should stay focused on helping incoming freshmen feel prepared before move-in. The best version of the MVP is not the broadest possible housing platform. It is a clear, believable, mobile-friendly dorm explorer that helps students understand their future room and make better planning decisions. If we can make that experience feel useful with Stanford freshmen first, we will have a stronger foundation for expanding beyond Stanford dorms later.
+The discovery insight held all the way through the build: trust beat technology. TreeView wins not because its 3D is impressive but because the rooms are real, the reviews are real, and the distances are real. The foundation for expansion is no longer hypothetical — the multi-school pipeline exists — but the next phase should deepen Stanford trust (authentic per-dorm photos, verified reviews, accounts) before chasing breadth. The bar for success: a freshman should be able to say, "I chose my dorm, packed, and planned my room with TreeView — and it looked exactly like I expected when I walked in."
